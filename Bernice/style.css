@@ -1,0 +1,88 @@
+body {
+    background: linear-gradient(to top, #2eabff, #f061b9, #ff9203);
+    margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+h1 {
+    text-align: center;
+}
+
+#p1 {
+    background: linear-gradient(to bottom, #2eabff,#ffffff, #ffffff);
+
+    border-radius: 20px;
+
+    border-style: solid;
+    border-color:rgb(11, 11, 153);
+    border-width: 2px;
+    padding: 15px;
+    width: 350px;
+    margin: 20px auto;
+    box-shadow: 
+    0 0 5px white,
+    0 0 5px white;
+    position: fixed;
+    left: 35.5%;
+
+    font-size: 24px;
+    color: rgb(11, 11, 104);
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.box1 {
+
+}
+h2 {
+    text-align: center;
+    background: linear-gradient(to top, #2eabff,#a1cdff,#ffffff, #ffffff);
+
+    border-radius: 20px;
+    position:fixed;
+
+    left: 34%;
+    top: 130px;
+
+    border-style: solid;
+    border-color:rgb(11, 11, 153);
+    border-width: 2px;
+    padding: 15px;
+    width: 400px;
+    box-shadow: 0 0 5px white,
+    0 0 5px white;
+    
+    font-size: 24px;
+    color: rgb(11, 11, 104);
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+
+p {
+    font-size: 18px;
+}
+
+.snoop {
+    position: fixed;
+    width: 90px;
+    height: auto;
+    transform: rotate(10deg);
+
+    bottom: 420px;
+    right: 420px;
+}
+.snoop1 {
+    position: fixed;
+    width: 110px;
+    height: auto;
+
+    bottom: 25px;
+    right: 780px;
+}
+.snoop2 {
+    position: fixed;
+    width: 110px;
+    height: auto;
+
+    bottom: 35px;
+    right: 440px;
+}
